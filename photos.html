@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photos - Paul's Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Paul</div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="photos.html" class="active">Photos</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>My Photos</h1>
+                <p class="page-subtitle">A collection of moments and memories</p>
+            </div>
+        </section>
+
+        <section class="photos-content">
+            <div class="container">
+                <div class="photos-grid" id="photosGrid">
+                    <div class="photo-item" onclick="openLightbox('image/picture 1.jpg', 'Photo 1')">
+                        <img src="image/picture 1.jpg" alt="Photo 1">
+                    </div>
+                    <div class="photo-item" onclick="openLightbox('image/picture 2.jpg', 'Photo 2')">
+                        <img src="image/picture 2.jpg" alt="Photo 2">
+                    </div>
+                    <div class="photo-item" onclick="openLightbox('image/profile.jpg', 'Photo 3')">
+                        <img src="image/profile.jpg" alt="Photo 3">
+                    </div>
+                </div>
+                
+                <!-- Lightbox Modal -->
+                <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+                    <span class="lightbox-close">&times;</span>
+                    <img class="lightbox-content" id="lightbox-img" src="" alt="">
+                    <div class="lightbox-caption" id="lightbox-caption"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Paul. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
